@@ -1,0 +1,200 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden !important;
+  overflow-y: auto;
+}
+.collapse{
+    margin-right: 100px;
+}
+.container-fluid{
+    margin-left: 100px;
+
+}
+.m{
+ margin-left: 300px;
+ display: flex;
+ align-items: stretch;
+}
+
+ .navbar .btn {
+  height: 100%; /* navbar کی height کے برابر کر دے گا */
+}
+.scoreboard{
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    width: 100%;
+    background-color:white
+}
+.container{
+    padding-top: 150px;
+}
+
+  .carousel-item{ */
+    margin-top: 100px;
+  }
+  .container1{
+    padding-top: 200px;
+
+  }
+  .p{
+    font-size: 0.9rem;
+  }
+  .container1 {
+  background-color: #f8f9fa; /* light grey */
+  height: 400px;
+  width: 100%;
+  margin-top: 200px;
+}
+
+.hero {
+  background: url("./images/bg_3.png") no-repeat center center / cover;
+  padding: 4rem 0;
+  width: 100%;
+  max-height: 400vh;
+  margin: 0;
+  color: white;
+}
+
+.hero-content {
+  max-width: 2000px;
+  margin: 0 auto;
+  height: 400px;
+}
+
+  ✅ Step Slider
+  .slider-wrapper {
+    overflow: hidden;
+    width: 100%;
+  }
+  .slide p{
+    color: lightgray;
+    font-size: medium;
+  }
+  .slide h5{
+     margin-top: 5px;
+  }
+  .slider-track {
+    display: flex;
+    animation: slide-steps 16s steps(8) infinite; /* steps = images count */
+  }
+  .slide {
+    flex: 0 0 22%;
+    text-align: center;
+  }
+  .slide img {
+    width: 30%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid rgba(255,255,255,.7);
+    box-shadow: 0 4px 15px rgba(0,0,0,.3);
+  }
+
+  /* ✅ Keyframes for step-wise scroll */
+  @keyframes slide-steps {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  .card1{
+    margin-left: 50px;
+    padding: 3%;
+    margin-top: 30px;
+    box-shadow: gray;
+    background-color: lightgray;
+    width: 40%;
+  }
+.second-hero {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background: url('./images/bg_2.jpg') no-repeat center center/cover;
+  background-size: cover;
+}
+
+/* Dark overlay for second background */
+.second-hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 0;
+}/* Overlay text styling */
+.second-hero .overlay-text {
+  position: absolute;
+  top: 30px;
+  text-align: center;
+  width: 100%;
+  color: white;
+  z-index: 2;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+.second-hero .overlay-text h2 {
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.second-hero .overlay-text p {
+  font-size: 1.2rem;
+  margin-top: 5px;
+}
+
+/* Slider Container */
+.second-hero .slider {
+  width: 80%;
+  max-width: 400px;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+  z-index: 1;
+  position: relative;
+}
+
+
+.second-hero .slides {
+  display: flex;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.second-hero .slides img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  border-radius: 50%;
+}
+ /* Har image ko alag delay dete hain */
+.second-hero .slides img:nth-child(1) { animation-delay: 0s; }
+.second-hero .slides img:nth-child(2) { animation-delay: 3s; }
+.second-hero .slides img:nth-child(3) { animation-delay: 6s; }
+
+ @keyframes slideOneByOne {
+  0%   { transform: translateX(0%); }
+  30%  { transform: translateX(0%); }
+  33%  { transform: translateX(-100%); }
+  63%  { transform: translateX(-100%); }
+  66%  { transform: translateX(-200%); }
+  96%  { transform: translateX(-200%); }
+  100% { transform: translateX(0%); }
+}
+/* Reuse the same overlay-text, slider, slides, keyframes CSS */
+.img{
+  margin-top: 100px;
+  height: 900px;
+  margin-bottom: 100px;
+
+}
